@@ -1,11 +1,11 @@
-# 🚀 Social Writer - Nền tảng Quản lý Nội dung Mạng Xã hội với AI
+# 🚀 Social Writer - Trợ lý AI Viết & Đăng Bài Mạng Xã Hội Tự Động
 
 <p align="center">
   <img src="screenshots/trang_chu.png" alt="Social Writer Dashboard" width="100%">
 </p>
 
 <p align="center">
-  <strong>Tạo nội dung chất lượng cao, lên lịch đăng bài tự động, quản lý đa nền tảng - Tất cả trong một!</strong>
+  <strong>Lên ý tưởng thông minh → Viết bài tối ưu cho từng nền tảng → Tự động đăng & hẹn giờ!</strong>
 </p>
 
 <p align="center">
@@ -19,13 +19,13 @@
 
 ## 🎯 Giới thiệu
 
-**Social Writer** là nền tảng quản lý nội dung mạng xã hội toàn diện, tích hợp AI tiên tiến giúp bạn:
+**Social Writer** là trợ lý AI thông minh giúp bạn tự động hóa quy trình sáng tạo nội dung mạng xã hội:
 
-- ✍️ **Tạo nội dung tự động** với AI (Gemini, Claude, OpenAI)
-- 🖼️ **Tạo ảnh bằng AI** (Imagen, Stability AI, DALL-E) hoặc từ template có sẵn
-- 📅 **Lên lịch đăng bài** tự động trên nhiều nền tảng
+- 💡 **Lên ý tưởng thông minh** từ AI, YouTube, tìm kiếm Web, URL bất kỳ
+- ✍️ **Viết bài tự động** với AI (Gemini, Claude, OpenAI) - tối ưu cho từng nền tảng
+- 🖼️ **Tạo ảnh bằng AI** (Imagen, Stability AI, DALL-E) hoặc từ template
+- 📅 **Đăng bài & hẹn giờ** tự động trên 6 nền tảng cùng lúc
 - 🏢 **Quản lý thương hiệu** với logo, màu sắc, slogan
-- 📊 **Phân tích hiệu suất** bài viết
 
 ### Hỗ trợ các nền tảng
 
